@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8E1"/>
+      <stop offset="100%" stop-color="#FFECB3"/>
+    </linearGradient>
+    <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="25%" stop-color="#F5F5F5" stop-opacity="0.3"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#E0E0E0" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="palmSugar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#4A2511"/>
+      <stop offset="60%" stop-color="#7B3F00"/>
+      <stop offset="100%" stop-color="#A0522D" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="coconutMilk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F5EDE0"/>
+    </linearGradient>
+    <linearGradient id="cendolGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#43A047"/>
+      <stop offset="50%" stop-color="#2E7D32"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#174C32" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background aura -->
+  <circle cx="160" cy="190" r="140" fill="url(#bgGlow)"/>
+
+  <!-- Cup Shadow -->
+  <ellipse cx="160" cy="350" rx="65" ry="14" fill="#0E3321" opacity="0.18"/>
+
+  <!-- Cup Body Group -->
+  <g filter="url(#shadow)">
+    <!-- Liquid Content Clip Path -->
+    <clipPath id="cupClip">
+      <path d="M96 90 L108 325 C109 334 116 340 126 340 L194 340 C204 340 211 334 212 325 L224 90 Z"/>
+    </clipPath>
+
+    <!-- Base Cup Background inside -->
+    <path d="M96 90 L108 325 C109 334 116 340 126 340 L194 340 C204 340 211 334 212 325 L224 90 Z" fill="#FDFCF7"/>
+
+    <!-- Inside Liquid Layers -->
+    <g clip-path="url(#cupClip)">
+      <!-- Coconut Milk Base (Top to bottom) -->
+      <rect x="90" y="90" width="140" height="250" fill="url(#coconutMilk)"/>
+
+      <!-- Palm Sugar Bottom Layer -->
+      <path d="M90 260 Q 130 250 160 265 T 230 255 L 230 350 L 90 350 Z" fill="url(#palmSugar)"/>
+      <path d="M120 255 Q 125 210 135 245 Q 145 280 155 240 Q 170 215 180 255 Q 195 230 205 260 L 215 350 L 105 350 Z" fill="#6A3805" opacity="0.75"/>
+
+      <!-- Floating Cendol Droplets (Green worm jelly) -->
+      <!-- Bottom/Middle Cendol -->
+      <path d="M125 290 Q 130 270 145 280 Q 155 288 150 300 Q 140 305 130 300 Z" fill="url(#cendolGrad)"/>
+      <path d="M165 280 Q 180 265 190 280 Q 195 295 180 305 Q 170 305 165 290 Z" fill="url(#cendolGrad)"/>
+      <path d="M140 240 Q 155 225 170 235 Q 175 250 160 260 Q 145 260 140 240 Z" fill="url(#cendolGrad)"/>
+      <path d="M115 250 Q 120 230 135 240 Q 140 255 128 265 Q 118 265 115 250 Z" fill="url(#cendolGrad)"/>
+      <path d="M175 230 Q 190 215 200 230 Q 205 245 190 255 Q 178 250 175 230 Z" fill="url(#cendolGrad)"/>
+      <path d="M94 150 Q 140 135 160 152 T 226 142 L 226 185 Q 160 195 94 180 Z" fill="#FFA000" opacity="0.6"/>
+      <!-- Mid-High Cendol -->
+      <path d="M130 180 Q 145 165 160 175 Q 165 190 150 200 Q 135 200 130 180 Z" fill="url(#cendolGrad)"/>
+      <path d="M165 170 Q 180 155 195 168 Q 198 182 185 192 Q 172 190 165 170 Z" fill="url(#cendolGrad)"/>
+      <path d="M110 205 Q 125 190 140 200 Q 142 215 130 225 Q 115 222 110 205 Z" fill="url(#cendolGrad)"/>
+
+      <!-- Ice Cubes at Top -->
+      <rect x="120" y="110" width="34" height="34" rx="6" fill="#FFFFFF" fill-opacity="0.8" stroke="#E0F2F1" stroke-width="1.5"/>
+      <rect x="162" y="118" width="36" height="36" rx="6" fill="#FFFFFF" fill-opacity="0.75" stroke="#E0F2F1" stroke-width="1.5" transform="rotate(12 180 136)"/>
+      <rect x="135" y="140" width="32" height="32" rx="5" fill="#FFFFFF" fill-opacity="0.7" stroke="#E0F2F1" stroke-width="1.5" transform="rotate(-8 151 156)"/>
+    </g>
+
+    <!-- Transparent Plastic Cup Overlay & Reflections -->
+    <path d="M96 90 L108 325 C109 334 116 340 126 340 L194 340 C204 340 211 334 212 325 L224 90 Z" fill="url(#cupGrad)"/>
+
+    <!-- Left Glossy Highlight -->
+    <path d="M104 95 L114 322 C115 328 118 333 124 333 L128 333 L116 95 Z" fill="#FFFFFF" fill-opacity="0.45"/>
+
+    <!-- Cup Rim & Lid -->
+    <ellipse cx="160" cy="90" rx="64" ry="12" fill="#FFF8E1" stroke="#A5D6A7" stroke-width="2"/>
+    <ellipse cx="160" cy="90" rx="58" ry="8" fill="#FFECB3" fill-opacity="0.5"/>
+    <!-- Dome Lid Rim -->
+    <path d="M96 90 C96 68 125 52 160 52 C195 52 224 68 224 90" fill="none" stroke="#E0E0E0" stroke-width="3" stroke-opacity="0.7"/>
+    <ellipse cx="160" cy="52" rx="14" ry="4" fill="#81C784"/>
+
+    <!-- Bamboo/Paper Straw -->
+    <path d="M165 30 L155 120" stroke="#8D6E63" stroke-width="9" stroke-linecap="round"/>
+    <path d="M165 30 L155 120" stroke="#D7CCC8" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+
+    <!-- DAWET.IN Cup Seal / Badge -->
+    <circle cx="160" cy="205" r="24" fill="#174C32" fill-opacity="0.9" stroke="#A8D5A2" stroke-width="1.5"/>
+    <text x="160" y="202" font-family="Arial, sans-serif" font-weight="900" font-size="7.5" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">DAWET.IN</text>
+    <text x="160" y="213" font-family="Arial, sans-serif" font-weight="500" font-size="5" fill="#A8D5A2" text-anchor="middle">NANGKA</text>
+  </g>
+</svg>
